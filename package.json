@@ -1,0 +1,11 @@
+{
+  "name": "com.raiden.shaderstripper",
+  "version": "1.0.0",
+  "displayName": "Shader Stripper",
+  "unity": "2018.2",
+  "description": "Shader Stripper",
+  "author": {
+    "name": "Raidenxd2",
+    "url": "https://raidenxd2.github.io/"
+  }
+}
