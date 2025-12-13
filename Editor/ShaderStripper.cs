@@ -39,7 +39,11 @@ public class ShaderStripper : IPreprocessShaders
     public void OnProcessShader(Shader shader, ShaderSnippetData snippet, IList<ShaderCompilerData> data)
     {
         // If sss doesn't exist don't do anything
+#if UNITY_6000_0_OR_NEWER
         if (!AssetDatabase.AssetPathExists(sssName))
+#else
+        if (AssetDatabase.GetMainAssetTypeAtPath(sssName) == null)
+#endif
         {
             return;
         }
